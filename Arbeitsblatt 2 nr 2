@@ -1,0 +1,14 @@
+def ggt(a, b):
+  
+
+    while a != b:
+        if a > b:
+            a = a - b
+        elif b > a:
+            b = b - a
+    return a
+
+a = int(input("Bitte geben Sie eine Zahl für a an: "))
+b = int(input("Bitte geben Sie eine Zahl für b an: "))
+
+print(ggt(a,b))
